@@ -94,6 +94,7 @@ Do not expose this server directly to the public internet or enable Funnel.
 ```sh
 python3 -m unittest discover -s tests -v
 node --check webapp/app.js
+git diff --check
 ```
 
 Node is needed only for JavaScript validation and the optional browser test,
